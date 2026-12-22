@@ -1,0 +1,27 @@
+{
+  "name": "yuyay-whatsapp-chatbot",
+  "version": "1.0.0",
+  "description": "ChatBot de WhatsApp para Yuyay (Tarjetas electrónicas, invitaciones digitales y catálogos interactivos) sin base de datos externa",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "server": "node src/server.js",
+    "test": "node test/bot.test.js"
+  },
+  "author": "Yuyay",
+  "license": "MIT",
+  "dependencies": {
+    "baileys": "^7.0.0-rc14",
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "node-fetch": "^2.7.0",
+    "ollama": "^0.6.4",
+    "openai": "^4.28.4",
+    "pino": "^9.2.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "uuid": "^14.0.3"
+  }
+}
